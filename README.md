@@ -8,9 +8,9 @@
 
 This repository hosts the **downloads only**. By installing, you agree to the beta terms in [EULA.md](EULA.md).
 
-## What's new in 0.7.3
+## What's new in 0.7.4
 
-A release about checking and fixing pages, and about how pages look outside GOV.UK. **Fix with AI and Refine with AI change the right section** and say what they did, and one fix runs at a time. **The Validation panel checks the page on screen** against that page's own design system, reports malformed HTML and ids used twice, and never shows another page's result as current; auto-fix guesses less and can no longer write one page's fixes into another. **USWDS, Bootstrap Italia, NSW, Scottish Government and Digital Agency (Japan) pages** get the spacing, icons and body text their design systems call for, in the preview, exports, the assessment evidence and the LAN share, and **pages can no longer load styles or images from another server**. **Available now for macOS and Windows**: any earlier install can move to 0.7.3 in place via **Settings → Updates**. See the [release notes](https://github.com/digitalcourtney87/prompt-to-page/releases/latest) for the full list.
+A release that adds Prompt to Page's own model and makes small models more dependable. **Prompt to Page native 0.3 (beta)** is a new entry in the model list, a fine-tune of IBM Granite 4.1 3B: instead of writing HTML it describes the page, and the app turns that description into GOV.UK or USWDS markup. Ask in plain words, such as "A page asking for the applicant's date of birth"; it makes new pages from the chat and for every page of a journey, and says plainly what it doesn't do. **A reply that starts repeating itself is stopped** rather than running for minutes, **Scottish Government pages start from a worked example** of the right kind of page, and **Validation says what a clean result means**. Opening the app a second time now brings its window forward and keeps its local AI running. **Available now for macOS**: any earlier Mac install can move to 0.7.4 in place via **Settings → Updates**. The Windows installer for 0.7.4 follows; until then, Windows users can install [0.7.3](https://github.com/digitalcourtney87/prompt-to-page/releases/tag/v0.7.3). See the [release notes](https://github.com/digitalcourtney87/prompt-to-page/releases/latest) for the full list.
 
 ## Requirements
 
