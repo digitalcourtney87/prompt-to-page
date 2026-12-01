@@ -8,9 +8,9 @@
 
 This repository hosts the **downloads only**. By installing, you agree to the beta terms in [EULA.md](EULA.md).
 
-## What's new in 0.7.4
+## What's new in 0.7.5
 
-A release that adds Prompt to Page's own model and makes small models more dependable. **Prompt to Page native 0.3 (beta)** is a new entry in the model list, a fine-tune of IBM Granite 4.1 3B: instead of writing HTML it describes the page, and the app turns that description into GOV.UK or USWDS markup. Ask in plain words, such as "A page asking for the applicant's date of birth"; it makes new pages from the chat and for every page of a journey, and says plainly what it doesn't do. **A reply that starts repeating itself is stopped** rather than running for minutes, **Scottish Government pages start from a worked example** of the right kind of page, and **Validation says what a clean result means**. Opening the app a second time now brings its window forward and keeps its local AI running. **Available now for macOS and Windows**: any earlier install can move to 0.7.4 in place via **Settings → Updates**. See the [release notes](https://github.com/digitalcourtney87/prompt-to-page/releases/latest) for the full list.
+A release that takes **Prompt to Page native 0.3** further: it now makes **Abstract** pages, can **add a question to a form** with Add section, and **says what it left out** when you ask for something it can't make, such as a table. Its form pages go to their next page. **Exported prototypes ask search engines not to index them.** Each design system's pages are more faithful: Abstract gains a Warning and styled tables, NHS.UK follow-up questions open in the preview and in downloaded prototypes, NSW dropdowns and checkboxes follow the design system's markup, and Scottish Government pages show their heading once. The page check no longer warns about markup those design systems write themselves. Each model's setup card shows its licence, and the installers carry the full licence texts. **Available now for macOS**; the Windows installer follows, and until then the 0.7.4 MSI is linked from the release. Any earlier macOS install can move to 0.7.5 in place via **Settings → Updates**. See the [release notes](https://github.com/digitalcourtney87/prompt-to-page/releases/latest) for the full list.
 
 ## Requirements
 
