@@ -8,9 +8,9 @@
 
 This repository hosts the **downloads only**. By installing, you agree to the beta terms in [EULA.md](EULA.md).
 
-## What's new in 0.7.5
+## What's new in 0.7.6
 
-A release that takes **Prompt to Page native 0.3** further: it now makes **Abstract** pages, can **add a question to a form** with Add section, and **says what it left out** when you ask for something it can't make, such as a table. Its form pages go to their next page. **Exported prototypes ask search engines not to index them.** Each design system's pages are more faithful: Abstract gains a Warning and styled tables, NHS.UK follow-up questions open in the preview and in downloaded prototypes, NSW dropdowns and checkboxes follow the design system's markup, and Scottish Government pages show their heading once. The page check no longer warns about markup those design systems write themselves. Each model's setup card shows its licence, and the installers carry the full licence texts. **Available now for macOS and Windows.** Any earlier install can move to 0.7.5 in place via **Settings → Updates**. See the [release notes](https://github.com/digitalcourtney87/prompt-to-page/releases/latest) for the full list.
+A small release. **Prompt to Page native 0.3** now makes **NHS.UK**, **Scottish Government** and **NSW Design System** pages, from the chat and for every page of a journey, and can add a question to a form on each; it already made GOV.UK, USWDS and Abstract pages. **A button outside its form now submits that form** in the preview, a downloaded prototype, a Prototype Kit export and Share for testing. **A route the model made up is caught on a small project too**, not only once a project has two pages besides its start page. On Abstract pages, a date written as one group has its day, month and year boxes on one row. **Available now for macOS; the Windows installer follows.** A macOS install can move to 0.7.6 in place via **Settings → Updates**. See the [release notes](https://github.com/digitalcourtney87/prompt-to-page/releases/latest) for the full list.
 
 ## Requirements
 
